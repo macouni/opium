@@ -1,0 +1,25 @@
+@media screen and(max-width:900px) and (min-width:775px){
+   .counter-wrapper{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+    padding: 4em 2em;
+}
+.counter {
+    text-align: center;
+}
+}
+@media (max-width: 767px) {
+    .counter-wrapper {
+        grid-template-columns: 1fr;
+        padding: 3em 1em;
+    }
+
+    .counter h2 {
+        font-size: 2rem;
+    }
+
+    .counter h3 {
+        font-size: 1rem;
+    }
+}

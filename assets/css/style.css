@@ -1,0 +1,252 @@
+:root{
+    --bgdark:#080808;
+}
+html, body {
+    height: 100%;
+}
+main {
+    flex: 1;
+}
+body{display: flex;
+    flex-direction: column;background-color: var(--bgdark);}
+*{font-family: fontmine;color:white;}
+@font-face {
+    font-family:fontmine;
+    src: url(../font/TitilliumWeb-Regular.ttf);
+}
+ul{list-style-type: none;}
+html{
+    scroll-behavior: smooth;
+}
+.logo{
+    width:155px;
+}
+a{color:white;}
+.bgColorDark{
+    background-color: var(--bgdark);
+}
+.thing img {
+    height: 550px;
+    object-fit: cover;
+}
+.navbar a:hover,
+.footer a:hover {
+  text-decoration: underline;
+}
+#wrapper{
+    width:100%;
+}
+.section-space {
+    margin: 100px 0;
+}
+
+img{width:100%;}
+.counter-wrapper{
+    padding:4em 2em;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+
+}
+.counter {
+    text-align: center;
+    opacity: 1;
+}
+.counter h3{
+    font-size: 1.2em;
+    margin-bottom: 0.5em;
+}
+.Allproducts{
+  cursor: pointer;
+}
+
+.Allproducts:hover {
+       transform: scale(1.02);
+    transition: 500ms all;
+    box-shadow: 0px 0px 10px #343434;
+}
+.Allproducts:hover .card{
+  transform: scale(1.03);
+  transition: .3s;
+}
+
+ .bgP{
+    background-image:linear-gradient(rgba(0,0,0,0.3),rgba(0,0,0,0.3)), url("../img/banerParfem.webp") ;
+    background-attachment: fixed; 
+    min-height: auto;
+    padding: 80px 0;
+ }
+.product-slide {
+    padding: 15px;
+}
+.section-space h1 {
+    margin-bottom: 40px;
+}
+.nav-items:last-child {
+    margin-left: 10px;
+}
+.breadcrumb-current {
+  color: #fff;
+  text-decoration: underline;
+}
+
+.breadcrumb-home {
+  text-decoration: none !important;
+}
+ /* SHOP FILTER SELECTS */
+.form-select,
+ #genderFilter,
+#priceSort {
+    background-color: #2b2b2b;  
+    color: #ffffff;             
+    border: 1px solid #555;
+    padding: 10px;
+}
+
+/* boja opcija kad se otvori select */
+#genderFilter option,
+#priceSort option {
+    background-color: #2b2b2b;
+    color: #ffffff;
+}
+
+/* razmak između selectova */
+#genderFilter {
+    margin-right: 15px;
+}
+
+/* fokus efekat */
+#genderFilter:focus,
+#priceSort:focus {
+    outline: none;
+    box-shadow: 0 0 5px rgba(255,255,255,0.3);
+    border-color: #aaa;
+}
+
+ .mssgBg,.bgP{
+    background-size: cover; 
+    color:white;
+    background-position: center;
+}
+.mssgBg{
+    background-image:linear-gradient(rgba(0,0,0,0.3),rgba(0,0,0,0.3)), url("../img/banerAD.jpg") ;
+     height:400px;
+     position:relative;
+     background-attachment: fixed;
+}
+.mssg-text{
+    width:90%;
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    text-align:center;
+}.mssg-text h3{
+    font-size: 40px;
+}
+.category-box {
+    position: relative;
+    display: block;
+    overflow: hidden;
+    height: 350px;
+}
+
+.category-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.category-box:hover img {
+    transform: scale(1.05);
+}
+
+.category-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.25);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.category-overlay h2 {
+    color: white;
+    font-size: 3rem;
+    letter-spacing: 4px;
+    font-weight: bold;
+}
+#singleProduct img {
+  max-width: 90%;
+  border-radius: 10px;
+}
+
+#singleProduct h2 {
+  font-weight: bold;
+}
+
+
+/* svi inputi, selecti i textarea */
+#forma input,
+#forma select,
+#forma textarea {
+    background-color: #2b2b2b;
+    color: #ffffff;
+    border: 1px solid #555;
+}
+
+/* placeholder tekst */
+#forma input::placeholder,
+#forma textarea::placeholder {
+    color: #bfbfbf;
+}
+
+/* option u selectu */
+#forma option {
+    background-color: #2b2b2b;
+    color: #ffffff;
+}
+
+/* fokus efekat */
+#forma input:focus,
+#forma select:focus,
+#forma textarea:focus {
+    background-color: #2b2b2b;
+    color: #ffffff;
+    border-color: #aaa;
+    box-shadow: 0 0 5px rgba(255,255,255,0.25);
+    outline: none;
+}
+
+
+#forma .btn {
+    background-color: #2b2b2b;
+    color: #ffffff;
+    border: none;
+}
+
+#forma .btn:hover {
+    background-color: #545353;
+}
+
+/* tekst greske ispod inputa */
+.error-text {
+    display: block;
+    font-size: 12px;
+    color: #ff8fa3; /* roze */
+    margin-top: 5px;
+}
+
+/* input sa greskom */
+.greska {
+    border: 1px solid #ff8fa3 !important;
+    background-color: #ffd6de !important;
+    color: #000;
+}
+
+/* ispravno */
+.ok {
+    border: 1px solid #4caf50;
+    background-color: #2b2b2b;
+}
+
